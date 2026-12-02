@@ -1,0 +1,62 @@
+{
+  "name": "hydrateme",
+  "version": "1.0.3",
+  "description": "An animated desktop companion who reminds you to drink water every 45 minutes while your computer is awake.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "autostart:enable": "node scripts/install-autostart.js",
+    "autostart:disable": "node scripts/uninstall-autostart.js",
+    "dist": "electron-builder --win nsis"
+  },
+  "keywords": [
+    "electron",
+    "desktop-pet",
+    "water-reminder",
+    "hydration",
+    "animation"
+  ],
+  "author": "Thisari Hettiarachchi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thisari-hettiarachchi/hydrate-buddy.git"
+  },
+  "homepage": "https://github.com/thisari-hettiarachchi/hydrate-buddy#readme",
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "gifenc": "^1.0.3",
+    "jimp": "0.22.12"
+  },
+  "build": {
+    "appId": "com.thisari.hettiarachchi.hydrateme",
+    "productName": "HydrateMe",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "Videos/**/*.mp4",
+      "assets/tray.png"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "HydrateMe",
+      "artifactName": "HydrateMe-Setup-${version}.${ext}"
+    }
+  }
+}

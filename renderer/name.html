@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com;" />
+    <title>Your name</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+      
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+        background: linear-gradient(135deg, #fffdf8 0%, #f6faff 100%);
+        color: #0f172a;
+        padding: 24px;
+        -webkit-user-select: none;
+        user-select: none;
+        overflow: hidden;
+      }
+      h1 { font-size: 18px; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.01em; }
+      p.sub { font-size: 13px; font-weight: 500; color: #64748b; margin-bottom: 18px; }
+      input {
+        width: 100%;
+        font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        padding: 12px 14px;
+        border: 1.5px solid rgba(15, 23, 42, 0.12);
+        border-radius: 12px;
+        outline: none;
+        background: rgba(255, 255, 255, 0.8);
+        box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        -webkit-user-select: text;
+        user-select: text;
+      }
+      input:focus { 
+        border-color: #0ea5e9; 
+        box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.15), inset 0 1px 2px rgba(0, 0, 0, 0.02);
+      }
+      .row { display: flex; gap: 12px; margin-top: 20px; justify-content: flex-end; }
+      button {
+        font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, background 0.2s ease;
+      }
+      button:hover {
+        transform: translateY(-2px) scale(1.03);
+      }
+      button:active {
+        transform: translateY(0) scale(0.96);
+      }
+      .save { 
+        background: linear-gradient(135deg, #0ea5e9, #0284c7); 
+        color: #fff; 
+        box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+      }
+      .save:hover { 
+        box-shadow: 0 6px 16px rgba(2, 132, 199, 0.4);
+      }
+      .cancel { 
+        background: rgba(15, 23, 42, 0.05); 
+        color: #475569; 
+      }
+      .cancel:hover { 
+        background: rgba(15, 23, 42, 0.08); 
+        color: #0f172a;
+      }
+      p.hint { font-size: 11px; font-weight: 500; color: #94a3b8; margin-top: 14px; text-align: left; }
+    </style>
+  <body>
+    <h1>What should your buddy call you?</h1>
+    <p class="sub">Your buddy will use your name in reminders.</p>
+    <input id="name" maxlength="24" placeholder="e.g. Alex" autocomplete="off" />
+    <div class="row">
+      <button id="cancel" class="cancel">Cancel</button>
+      <button id="save" class="save">Save</button>
+    </div>
+    <p class="hint">Leave it blank if you prefer reminders without a name.</p>
+    <script src="name.js"></script>
+  </body>
+</html>
