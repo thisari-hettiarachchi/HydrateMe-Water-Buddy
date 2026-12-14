@@ -134,11 +134,7 @@ Some ideas for making HydrateMe even better:
 - 🥛 Customizable daily water intake goals.
 - 🎨 More animated buddies and customization options.
 
-## 📄 License
-
-This project is licensed under the **MIT License**. See the `LICENSE` file for details.
-
----
+⭐ If you find HydrateMe-Water-Buddy interesting, consider giving the repository a star!
 
 <div align="center">
 
