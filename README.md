@@ -1,4 +1,6 @@
-# HydrateMe
+<img width="1672" height="941" alt="HydrateMe" src="https://github.com/user-attachments/assets/7200dc0b-b7dd-4434-95db-b8edbc6ec930" />
+
+## HydrateMe
 
 HydrateMe is a small Windows desktop companion that nudges you to drink water. An animated buddy appears on your desktop, asks whether you drank, and celebrates when you confirm. The app stays in the system tray between reminders.
 
